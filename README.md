@@ -3,7 +3,7 @@
 An interactive, audit-ready Excel MIS Dashboard analyzing customer churn patterns across **7,043 telecom customers** (overall churn rate: **26.54%**).
 
 ## Dashboard Preview
-![Excel Dashboard](Excel%20dashboard%20.png)
+![Excel Dashboard](Excel%20Dashboard%20.png)
 
 ## Project Objective
 To identify the primary drivers behind customer churn and provide actionable retention recommendations through a structured, formula-linked Excel workbook.
